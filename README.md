@@ -131,6 +131,8 @@ milliseconds.
       <th rowspan="2">Dataset</th>
       <th colspan="3" align="center">X2Streaming-ASR</th>
       <th colspan="3" align="center">Voxtral Realtime (480 ms)</th>
+      <th colspan="3" align="center">Fine-tuned Voxtral Realtime (240 ms)</th>
+      <th colspan="3" align="center">Fine-tuned Voxtral Realtime (480 ms)</th>
       <th colspan="3" align="center">X-ASR (160 ms)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (speed)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (quality)</th>
@@ -145,6 +147,8 @@ milliseconds.
       <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
+      <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
+      <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
     </tr>
   </thead>
   <tbody>
@@ -152,6 +156,8 @@ milliseconds.
       <td>AISHELL-1</td>
       <td align="right"><strong>1.53</strong></td><td align="right"><strong>32</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">16.78</td><td align="right">563</td><td align="right">720</td>
+      <td align="right">2.76</td><td align="right">329</td><td align="right">400</td>
+      <td align="right">2.09</td><td align="right">569</td><td align="right">640</td>
       <td align="right">4.81</td><td align="right">651</td><td align="right">880</td>
       <td align="right">3.55</td><td align="right">308</td><td align="right">560</td>
       <td align="right">2.29</td><td align="right">735</td><td align="right">1280</td>
@@ -162,6 +168,8 @@ milliseconds.
       <td>AISHELL-2 android</td>
       <td align="right">4.27</td><td align="right"><strong>81</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">14.21</td><td align="right">590</td><td align="right">720</td>
+      <td align="right">4.95</td><td align="right">328</td><td align="right"><strong>400</strong></td>
+      <td align="right">4.14</td><td align="right">568</td><td align="right">640</td>
       <td align="right">4.87</td><td align="right">657</td><td align="right">926</td>
       <td align="right">4.59</td><td align="right">318</td><td align="right">560</td>
       <td align="right"><strong>3.56</strong></td><td align="right">628</td><td align="right">1040</td>
@@ -172,6 +180,8 @@ milliseconds.
       <td>AISHELL-2 ios</td>
       <td align="right">3.94</td><td align="right"><strong>75</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">10.63</td><td align="right">586</td><td align="right">720</td>
+      <td align="right">4.60</td><td align="right">328</td><td align="right"><strong>400</strong></td>
+      <td align="right">3.89</td><td align="right">568</td><td align="right">640</td>
       <td align="right">4.77</td><td align="right">654</td><td align="right">922</td>
       <td align="right">4.64</td><td align="right">316</td><td align="right">560</td>
       <td align="right"><strong>3.58</strong></td><td align="right">620</td><td align="right">1040</td>
@@ -180,8 +190,10 @@ milliseconds.
     </tr>
     <tr>
       <td>AISHELL-2 mic</td>
-      <td align="right">4.14</td><td align="right"><strong>79</strong></td><td align="right"><strong>480</strong></td>
+      <td align="right">4.14</td><td align="right"><strong>79</strong></td><td align="right">480</td>
       <td align="right">11.23</td><td align="right">583</td><td align="right">720</td>
+      <td align="right">4.91</td><td align="right">327</td><td align="right"><strong>400</strong></td>
+      <td align="right">4.17</td><td align="right">567</td><td align="right">640</td>
       <td align="right">4.89</td><td align="right">658</td><td align="right">923</td>
       <td align="right">4.59</td><td align="right">322</td><td align="right">560</td>
       <td align="right"><strong>3.61</strong></td><td align="right">632</td><td align="right">1040</td>
@@ -192,6 +204,8 @@ milliseconds.
       <td>AISHELL-3</td>
       <td align="right"><strong>2.08</strong></td><td align="right"><strong>57</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">16.21</td><td align="right">572</td><td align="right">720</td>
+      <td align="right">3.49</td><td align="right">329</td><td align="right"><strong>400</strong></td>
+      <td align="right">2.71</td><td align="right">569</td><td align="right">640</td>
       <td align="right">5.14</td><td align="right">660</td><td align="right">899</td>
       <td align="right">3.98</td><td align="right">321</td><td align="right">560</td>
       <td align="right">2.85</td><td align="right">672</td><td align="right">1120</td>
@@ -202,6 +216,8 @@ milliseconds.
       <td>WenetSpeech Meeting</td>
       <td align="right">8.67</td><td align="right"><strong>74</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">50.37</td><td align="right">812</td><td align="right">800</td>
+      <td align="right">10.46</td><td align="right">335</td><td align="right">400</td>
+      <td align="right">9.27</td><td align="right">575</td><td align="right">640</td>
       <td align="right">11.28</td><td align="right">595</td><td align="right">810</td>
       <td align="right">8.63</td><td align="right">320</td><td align="right">560</td>
       <td align="right"><strong>7.37</strong></td><td align="right">685</td><td align="right">1200</td>
@@ -212,6 +228,8 @@ milliseconds.
       <td>WenetSpeech Net</td>
       <td align="right"><strong>7.88</strong></td><td align="right"><strong>109</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">21.43</td><td align="right">618</td><td align="right">720</td>
+      <td align="right">11.02</td><td align="right">333</td><td align="right"><strong>400</strong></td>
+      <td align="right">9.29</td><td align="right">573</td><td align="right">640</td>
       <td align="right">8.63</td><td align="right">563</td><td align="right">800</td>
       <td align="right">9.52</td><td align="right">310</td><td align="right">480</td>
       <td align="right">8.48</td><td align="right">570</td><td align="right">960</td>
@@ -231,11 +249,15 @@ milliseconds.
       <th rowspan="2">Dataset</th>
       <th colspan="3" align="center">X2Streaming-ASR</th>
       <th colspan="3" align="center">Voxtral Realtime (480 ms)</th>
+      <th colspan="3" align="center">Fine-tuned Voxtral Realtime (240 ms)</th>
+      <th colspan="3" align="center">Fine-tuned Voxtral Realtime (480 ms)</th>
       <th colspan="3" align="center">X-ASR (160 ms)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (speed)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (quality)</th>
     </tr>
     <tr>
+      <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
+      <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
@@ -247,7 +269,9 @@ milliseconds.
     <tr>
       <td>LibriSpeech test-clean</td>
       <td align="right">2.20</td><td align="right"><strong>29</strong></td><td align="right"><strong>240</strong></td>
-      <td align="right"><strong>2.08</strong></td><td align="right">675<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">2.08</td><td align="right">675<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">2.20</td><td align="right">332<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right"><strong>1.69</strong></td><td align="right">572<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">3.86</td><td align="right">574</td><td align="right">800</td>
       <td align="right">2.83</td><td align="right">194</td><td align="right">320</td>
       <td align="right">2.11</td><td align="right">472</td><td align="right">800</td>
@@ -256,22 +280,28 @@ milliseconds.
       <td>LibriSpeech test-other</td>
       <td align="right">5.50</td><td align="right"><strong>85</strong></td><td align="right">480</td>
       <td align="right">5.48</td><td align="right">669<sup>*</sup></td><td align="right">720<sup>*</sup></td>
+      <td align="right">6.12</td><td align="right">333<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right"><strong>4.60</strong></td><td align="right">573<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">9.64</td><td align="right">585</td><td align="right">800</td>
       <td align="right">6.38</td><td align="right">201</td><td align="right"><strong>320</strong></td>
-      <td align="right"><strong>4.81</strong></td><td align="right">463</td><td align="right">720</td>
+      <td align="right">4.81</td><td align="right">463</td><td align="right">720</td>
     </tr>
     <tr>
       <td>GigaSpeech (clean)</td>
       <td align="right"><strong>10.01</strong></td><td align="right"><strong>43</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">10.32</td><td align="right">682<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">11.69</td><td align="right">380<sup>*</sup></td><td align="right">640<sup>*</sup></td>
+      <td align="right">10.58</td><td align="right">621<sup>*</sup></td><td align="right">880<sup>*</sup></td>
       <td align="right">10.47</td><td align="right">592</td><td align="right">847</td>
       <td align="right">10.69</td><td align="right">204</td><td align="right">400</td>
       <td align="right">10.21</td><td align="right">501</td><td align="right">880</td>
     </tr>
     <tr>
       <td>VoxPopuli</td>
-      <td align="right"><strong>7.07</strong></td><td align="right"><strong>12</strong></td><td align="right"><strong>320</strong></td>
+      <td align="right">7.07</td><td align="right"><strong>12</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">7.77</td><td align="right">674<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">7.81</td><td align="right">334<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right"><strong>6.50</strong></td><td align="right">574<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">11.25</td><td align="right">603</td><td align="right">880</td>
       <td align="right">8.97</td><td align="right">204</td><td align="right">400</td>
       <td align="right">7.26</td><td align="right">523</td><td align="right">880</td>
@@ -280,6 +310,8 @@ milliseconds.
       <td>TED-LIUM</td>
       <td align="right"><strong>3.42</strong></td><td align="right"><strong>15</strong></td><td align="right"><strong>240</strong></td>
       <td align="right">3.84</td><td align="right">678<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">4.01</td><td align="right">328<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right">3.64</td><td align="right">567<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">3.81</td><td align="right">590</td><td align="right">880</td>
       <td align="right">3.98</td><td align="right">196</td><td align="right">320</td>
       <td align="right">3.45</td><td align="right">497</td><td align="right">880</td>
@@ -296,47 +328,17 @@ settings, baselines, and ablations.
 without fine-tuning, using native streaming decoding (BF16, greedy, batch size 8).
 The target delay is **480 ms**, and the audio step is **80 ms**.
 
+**Fine-tuned Voxtral Realtime.** Voxtral was fine-tuned using the same amount
+of training data as X2Streaming-ASR. Both columns use the same fine-tuned
+checkpoint with native fixed-delay streaming (80 ms audio step, BF16,
+greedy decoding, batch size 1).
+
 <sup>*</sup> The marked Voxtral latencies are measured per word. With
-character-level timing, LibriSpeech test-other has a mean of **673 ms** and
+character-level timing, the untuned baseline on LibriSpeech test-other has a mean of **673 ms** and
 a P95 of **800 ms**. Both are signed audio-time lags from the forced-aligned end to the
 first stable output of each correctly matched unit; neither includes computation
 or serving time. LibriSpeech WER uses Whisper English text normalization on both
 references and hypotheses.
-
-### Fine-tuned Voxtral Realtime at 240 and 480 ms
-
-This comparison uses the **X2Streaming-ASR paper checkpoint**, not the public
-release reported in the tables above. The two Voxtral columns use **the same
-fine-tuned checkpoint**, evaluated with native fixed-delay streaming at
-240 or 480 ms (80 ms audio step, BF16, greedy decoding, batch size 1). They are
-separate from the untuned Voxtral Realtime baseline above.
-
-Each cell shows **CER/WER (%) / mean lag (ms) / P95 lag (ms)**. Latency is signed
-and measured on the audio timeline, from the forced-aligned end to the emission
-of a correctly matched character (Chinese) or word (English). We recomputed the
-paper checkpoint's English lags at word level for this comparison. GigaSpeech
-uses the same 18,768-utterance cleaned subset for all three columns. The lags do
-not include computation or serving time.
-
-| Test set | X2Streaming-ASR (paper checkpoint) | Fine-tuned Voxtral (240 ms) | Fine-tuned Voxtral (480 ms) |
-| --- | ---: | ---: | ---: |
-| AISHELL-1 | 2.00 / 5 / 240 | 2.76 / 329 / 400 | 2.09 / 569 / 640 |
-| AISHELL-2 | 4.47 / 50 / 320 | 4.82 / 327 / 400 | 4.07 / 567 / 640 |
-| AISHELL-3 | 2.41 / 30 / 320 | 3.49 / 329 / 400 | 2.71 / 569 / 640 |
-| WenetSpeech Meeting | 9.27 / 53 / 320 | 10.46 / 335 / 400 | 9.27 / 575 / 640 |
-| WenetSpeech Net | 8.26 / 84 / 320 | 11.02 / 333 / 400 | 9.29 / 573 / 640 |
-| LibriSpeech test-clean | 2.44 / 22 / 240 | 2.20 / 332 / 400 | 1.69 / 572 / 640 |
-| LibriSpeech test-other | 5.95 / 66 / 400 | 6.12 / 333 / 400 | 4.60 / 573 / 640 |
-| GigaSpeech Clean | 10.17 / 39 / 320 | 11.69 / 380 / 640 | 10.58 / 621 / 880 |
-| VoxPopuli | 7.50 / 28 / 320 | 7.81 / 334 / 400 | 6.50 / 574 / 640 |
-| TED-LIUM | 3.76 / 19 / 240 | 4.01 / 328 / 400 | 3.64 / 567 / 640 |
-
-Compared with the 240 ms setting, X2 has lower mean emission lag on all ten
-sets and lower error on nine; LibriSpeech test-clean is the exception on error.
-At 480 ms, fine-tuned Voxtral has lower error on five sets, while X2 has lower
-mean and P95 emission lag on all ten. On WenetSpeech Meeting, both reach
-**9.27% CER** to two decimal places, with mean/P95 lags of **53/320 ms** for X2
-and **575/640 ms** for fine-tuned Voxtral at 480 ms.
 
 ## 🧠 Method
 

@@ -114,6 +114,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <th rowspan="2">数据集</th>
       <th colspan="3" align="center">X2Streaming-ASR</th>
       <th colspan="3" align="center">Voxtral Realtime (480 ms)</th>
+      <th colspan="3" align="center">微调 Voxtral Realtime (240 ms)</th>
+      <th colspan="3" align="center">微调 Voxtral Realtime (480 ms)</th>
       <th colspan="3" align="center">X-ASR (160 ms)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (Speed)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (Quality)</th>
@@ -128,6 +130,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
+      <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
+      <th align="right">CER</th><th align="right">Mean</th><th align="right">P95</th>
     </tr>
   </thead>
   <tbody>
@@ -135,6 +139,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>AISHELL-1</td>
       <td align="right"><strong>1.53</strong></td><td align="right"><strong>32</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">16.78</td><td align="right">563</td><td align="right">720</td>
+      <td align="right">2.76</td><td align="right">329</td><td align="right">400</td>
+      <td align="right">2.09</td><td align="right">569</td><td align="right">640</td>
       <td align="right">4.81</td><td align="right">651</td><td align="right">880</td>
       <td align="right">3.55</td><td align="right">308</td><td align="right">560</td>
       <td align="right">2.29</td><td align="right">735</td><td align="right">1280</td>
@@ -145,6 +151,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>AISHELL-2 android</td>
       <td align="right">4.27</td><td align="right"><strong>81</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">14.21</td><td align="right">590</td><td align="right">720</td>
+      <td align="right">4.95</td><td align="right">328</td><td align="right"><strong>400</strong></td>
+      <td align="right">4.14</td><td align="right">568</td><td align="right">640</td>
       <td align="right">4.87</td><td align="right">657</td><td align="right">926</td>
       <td align="right">4.59</td><td align="right">318</td><td align="right">560</td>
       <td align="right"><strong>3.56</strong></td><td align="right">628</td><td align="right">1040</td>
@@ -155,6 +163,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>AISHELL-2 ios</td>
       <td align="right">3.94</td><td align="right"><strong>75</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">10.63</td><td align="right">586</td><td align="right">720</td>
+      <td align="right">4.60</td><td align="right">328</td><td align="right"><strong>400</strong></td>
+      <td align="right">3.89</td><td align="right">568</td><td align="right">640</td>
       <td align="right">4.77</td><td align="right">654</td><td align="right">922</td>
       <td align="right">4.64</td><td align="right">316</td><td align="right">560</td>
       <td align="right"><strong>3.58</strong></td><td align="right">620</td><td align="right">1040</td>
@@ -163,8 +173,10 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
     </tr>
     <tr>
       <td>AISHELL-2 mic</td>
-      <td align="right">4.14</td><td align="right"><strong>79</strong></td><td align="right"><strong>480</strong></td>
+      <td align="right">4.14</td><td align="right"><strong>79</strong></td><td align="right">480</td>
       <td align="right">11.23</td><td align="right">583</td><td align="right">720</td>
+      <td align="right">4.91</td><td align="right">327</td><td align="right"><strong>400</strong></td>
+      <td align="right">4.17</td><td align="right">567</td><td align="right">640</td>
       <td align="right">4.89</td><td align="right">658</td><td align="right">923</td>
       <td align="right">4.59</td><td align="right">322</td><td align="right">560</td>
       <td align="right"><strong>3.61</strong></td><td align="right">632</td><td align="right">1040</td>
@@ -175,6 +187,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>AISHELL-3</td>
       <td align="right"><strong>2.08</strong></td><td align="right"><strong>57</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">16.21</td><td align="right">572</td><td align="right">720</td>
+      <td align="right">3.49</td><td align="right">329</td><td align="right"><strong>400</strong></td>
+      <td align="right">2.71</td><td align="right">569</td><td align="right">640</td>
       <td align="right">5.14</td><td align="right">660</td><td align="right">899</td>
       <td align="right">3.98</td><td align="right">321</td><td align="right">560</td>
       <td align="right">2.85</td><td align="right">672</td><td align="right">1120</td>
@@ -185,6 +199,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>WenetSpeech Meeting</td>
       <td align="right">8.67</td><td align="right"><strong>74</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">50.37</td><td align="right">812</td><td align="right">800</td>
+      <td align="right">10.46</td><td align="right">335</td><td align="right">400</td>
+      <td align="right">9.27</td><td align="right">575</td><td align="right">640</td>
       <td align="right">11.28</td><td align="right">595</td><td align="right">810</td>
       <td align="right">8.63</td><td align="right">320</td><td align="right">560</td>
       <td align="right"><strong>7.37</strong></td><td align="right">685</td><td align="right">1200</td>
@@ -195,6 +211,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>WenetSpeech Net</td>
       <td align="right"><strong>7.88</strong></td><td align="right"><strong>109</strong></td><td align="right"><strong>400</strong></td>
       <td align="right">21.43</td><td align="right">618</td><td align="right">720</td>
+      <td align="right">11.02</td><td align="right">333</td><td align="right"><strong>400</strong></td>
+      <td align="right">9.29</td><td align="right">573</td><td align="right">640</td>
       <td align="right">8.63</td><td align="right">563</td><td align="right">800</td>
       <td align="right">9.52</td><td align="right">310</td><td align="right">480</td>
       <td align="right">8.48</td><td align="right">570</td><td align="right">960</td>
@@ -214,11 +232,15 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <th rowspan="2">数据集</th>
       <th colspan="3" align="center">X2Streaming-ASR</th>
       <th colspan="3" align="center">Voxtral Realtime (480 ms)</th>
+      <th colspan="3" align="center">微调 Voxtral Realtime (240 ms)</th>
+      <th colspan="3" align="center">微调 Voxtral Realtime (480 ms)</th>
       <th colspan="3" align="center">X-ASR (160 ms)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (Speed)</th>
       <th colspan="3" align="center">Confucius4-R2T2 (Quality)</th>
     </tr>
     <tr>
+      <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
+      <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
       <th align="right">WER</th><th align="right">Mean</th><th align="right">P95</th>
@@ -230,7 +252,9 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
     <tr>
       <td>LibriSpeech test-clean</td>
       <td align="right">2.20</td><td align="right"><strong>29</strong></td><td align="right"><strong>240</strong></td>
-      <td align="right"><strong>2.08</strong></td><td align="right">675<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">2.08</td><td align="right">675<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">2.20</td><td align="right">332<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right"><strong>1.69</strong></td><td align="right">572<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">3.86</td><td align="right">574</td><td align="right">800</td>
       <td align="right">2.83</td><td align="right">194</td><td align="right">320</td>
       <td align="right">2.11</td><td align="right">472</td><td align="right">800</td>
@@ -239,22 +263,28 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>LibriSpeech test-other</td>
       <td align="right">5.50</td><td align="right"><strong>85</strong></td><td align="right">480</td>
       <td align="right">5.48</td><td align="right">669<sup>*</sup></td><td align="right">720<sup>*</sup></td>
+      <td align="right">6.12</td><td align="right">333<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right"><strong>4.60</strong></td><td align="right">573<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">9.64</td><td align="right">585</td><td align="right">800</td>
       <td align="right">6.38</td><td align="right">201</td><td align="right"><strong>320</strong></td>
-      <td align="right"><strong>4.81</strong></td><td align="right">463</td><td align="right">720</td>
+      <td align="right">4.81</td><td align="right">463</td><td align="right">720</td>
     </tr>
     <tr>
       <td>GigaSpeech (clean)</td>
       <td align="right"><strong>10.01</strong></td><td align="right"><strong>43</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">10.32</td><td align="right">682<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">11.69</td><td align="right">380<sup>*</sup></td><td align="right">640<sup>*</sup></td>
+      <td align="right">10.58</td><td align="right">621<sup>*</sup></td><td align="right">880<sup>*</sup></td>
       <td align="right">10.47</td><td align="right">592</td><td align="right">847</td>
       <td align="right">10.69</td><td align="right">204</td><td align="right">400</td>
       <td align="right">10.21</td><td align="right">501</td><td align="right">880</td>
     </tr>
     <tr>
       <td>VoxPopuli</td>
-      <td align="right"><strong>7.07</strong></td><td align="right"><strong>12</strong></td><td align="right"><strong>320</strong></td>
+      <td align="right">7.07</td><td align="right"><strong>12</strong></td><td align="right"><strong>320</strong></td>
       <td align="right">7.77</td><td align="right">674<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">7.81</td><td align="right">334<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right"><strong>6.50</strong></td><td align="right">574<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">11.25</td><td align="right">603</td><td align="right">880</td>
       <td align="right">8.97</td><td align="right">204</td><td align="right">400</td>
       <td align="right">7.26</td><td align="right">523</td><td align="right">880</td>
@@ -263,6 +293,8 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
       <td>TED-LIUM</td>
       <td align="right"><strong>3.42</strong></td><td align="right"><strong>15</strong></td><td align="right"><strong>240</strong></td>
       <td align="right">3.84</td><td align="right">678<sup>*</sup></td><td align="right">800<sup>*</sup></td>
+      <td align="right">4.01</td><td align="right">328<sup>*</sup></td><td align="right">400<sup>*</sup></td>
+      <td align="right">3.64</td><td align="right">567<sup>*</sup></td><td align="right">640<sup>*</sup></td>
       <td align="right">3.81</td><td align="right">590</td><td align="right">880</td>
       <td align="right">3.98</td><td align="right">196</td><td align="right">320</td>
       <td align="right">3.45</td><td align="right">497</td><td align="right">880</td>
@@ -279,38 +311,14 @@ https://github.com/user-attachments/assets/640f5a6d-c88b-4a59-a8c9-67ef3c833464
 不做微调，采用原生流式解码（BF16、贪心、batch size 8）。目标延迟为 **480 ms**，
 音频步长为 **80 ms**。
 
-<sup>*</sup> 标有星号的 Voxtral 延迟按词统计。LibriSpeech test-other 若按字统计，
+**微调 Voxtral Realtime 基线。** 微调使用的训练数据量与 X2Streaming-ASR 相同。
+240 ms 和 480 ms 两列使用同一个微调 checkpoint，均为原生固定延迟流式解码
+（80 ms 音频步长、BF16、贪心解码、batch size 1）。
+
+<sup>*</sup> 标有星号的 Voxtral 延迟按词统计。原版 Voxtral 的 LibriSpeech test-other 若按字统计，
 平均延迟为 **673 ms**，P95 为 **800 ms**。两种口径都只统计正确匹配的单元，按音频时间轴上的
 首次稳定输出时刻减去强制对齐的结束时刻，保留负值，不计入推理计算和服务耗时。
 LibriSpeech 的 WER 对参考和预测文本均使用 Whisper 英文文本归一化。
-
-### 微调 Voxtral Realtime：240 ms 与 480 ms 对比
-
-本表使用 **X2Streaming-ASR 论文版 checkpoint**，不是上方大表的公开发布版。Voxtral 两列
-使用**同一个微调 checkpoint**，分别以 240 ms 和 480 ms 的目标延迟运行原生固定延迟流式解码
-（80 ms 音频步长、BF16、贪心解码、batch size 1），区别于上方未微调的原版基线。
-
-每格依次为 **CER/WER（%）/ 平均发射延迟（ms）/ P95 发射延迟（ms）**。延迟只统计正确
-匹配的中文字符或英文词，是强制对齐结束到模型发射的音频时间差，保留负值，不含计算或服务
-耗时。这里将论文版的英文延迟统一重算为词级；GigaSpeech 三列均使用同一个包含 18,768 条音频的清洗子集。
-
-| 测试集 | X2Streaming-ASR（论文版） | 微调 Voxtral（240 ms） | 微调 Voxtral（480 ms） |
-| --- | ---: | ---: | ---: |
-| AISHELL-1 | 2.00 / 5 / 240 | 2.76 / 329 / 400 | 2.09 / 569 / 640 |
-| AISHELL-2 | 4.47 / 50 / 320 | 4.82 / 327 / 400 | 4.07 / 567 / 640 |
-| AISHELL-3 | 2.41 / 30 / 320 | 3.49 / 329 / 400 | 2.71 / 569 / 640 |
-| WenetSpeech Meeting | 9.27 / 53 / 320 | 10.46 / 335 / 400 | 9.27 / 575 / 640 |
-| WenetSpeech Net | 8.26 / 84 / 320 | 11.02 / 333 / 400 | 9.29 / 573 / 640 |
-| LibriSpeech test-clean | 2.44 / 22 / 240 | 2.20 / 332 / 400 | 1.69 / 572 / 640 |
-| LibriSpeech test-other | 5.95 / 66 / 400 | 6.12 / 333 / 400 | 4.60 / 573 / 640 |
-| GigaSpeech Clean | 10.17 / 39 / 320 | 11.69 / 380 / 640 | 10.58 / 621 / 880 |
-| VoxPopuli | 7.50 / 28 / 320 | 7.81 / 334 / 400 | 6.50 / 574 / 640 |
-| TED-LIUM | 3.76 / 19 / 240 | 4.01 / 328 / 400 | 3.64 / 567 / 640 |
-
-相比 240 ms 档，X2 在十套测试集上的平均发射延迟均更低，在其中九套上的错误率也更低，
-例外是 LibriSpeech test-clean。相比 480 ms 档，X2 在十套上的平均和 P95 发射延迟均更低，
-而微调 Voxtral 在五套上的错误率更低。WenetSpeech Meeting 上，两者 CER 四舍五入后同为
-**9.27%**，X2 的平均/P95 发射延迟为 **53/320 ms**，微调 Voxtral 480 ms 档为 **575/640 ms**。
 
 ## 🧠 方法
 

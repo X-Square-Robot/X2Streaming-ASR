@@ -303,6 +303,41 @@ first stable output of each correctly matched unit; neither includes computation
 or serving time. LibriSpeech WER uses Whisper English text normalization on both
 references and hypotheses.
 
+### Fine-tuned Voxtral Realtime at 240 and 480 ms
+
+This comparison uses the **X2Streaming-ASR paper checkpoint**, not the public
+release reported in the tables above. The two Voxtral columns use **the same
+fine-tuned checkpoint**, evaluated with native fixed-delay streaming at
+240 or 480 ms (80 ms audio step, BF16, greedy decoding, batch size 1). They are
+separate from the untuned Voxtral Realtime baseline above.
+
+Each cell shows **CER/WER (%) / mean lag (ms) / P95 lag (ms)**. Latency is signed
+and measured on the audio timeline, from the forced-aligned end to the emission
+of a correctly matched character (Chinese) or word (English). We recomputed the
+paper checkpoint's English lags at word level for this comparison. GigaSpeech
+uses the same 18,768-utterance cleaned subset for all three columns. The lags do
+not include computation or serving time.
+
+| Test set | X2Streaming-ASR (paper checkpoint) | Fine-tuned Voxtral (240 ms) | Fine-tuned Voxtral (480 ms) |
+| --- | ---: | ---: | ---: |
+| AISHELL-1 | 2.00 / 5 / 240 | 2.76 / 329 / 400 | 2.09 / 569 / 640 |
+| AISHELL-2 | 4.47 / 50 / 320 | 4.82 / 327 / 400 | 4.07 / 567 / 640 |
+| AISHELL-3 | 2.41 / 30 / 320 | 3.49 / 329 / 400 | 2.71 / 569 / 640 |
+| WenetSpeech Meeting | 9.27 / 53 / 320 | 10.46 / 335 / 400 | 9.27 / 575 / 640 |
+| WenetSpeech Net | 8.26 / 84 / 320 | 11.02 / 333 / 400 | 9.29 / 573 / 640 |
+| LibriSpeech test-clean | 2.44 / 22 / 240 | 2.20 / 332 / 400 | 1.69 / 572 / 640 |
+| LibriSpeech test-other | 5.95 / 66 / 400 | 6.12 / 333 / 400 | 4.60 / 573 / 640 |
+| GigaSpeech Clean | 10.17 / 39 / 320 | 11.69 / 380 / 640 | 10.58 / 621 / 880 |
+| VoxPopuli | 7.50 / 28 / 320 | 7.81 / 334 / 400 | 6.50 / 574 / 640 |
+| TED-LIUM | 3.76 / 19 / 240 | 4.01 / 328 / 400 | 3.64 / 567 / 640 |
+
+Compared with the 240 ms setting, X2 has lower mean emission lag on all ten
+sets and lower error on nine; LibriSpeech test-clean is the exception on error.
+At 480 ms, fine-tuned Voxtral has lower error on five sets, while X2 has lower
+mean and P95 emission lag on all ten. On WenetSpeech Meeting, both reach
+**9.27% CER** to two decimal places, with mean/P95 lags of **53/320 ms** for X2
+and **575/640 ms** for fine-tuned Voxtral at 480 ms.
+
 ## 🧠 Method
 
 <div align="center">
